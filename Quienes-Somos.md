@@ -14,3 +14,9 @@ Nací en el 2005, entre en sistemas dado un gusto por los videojuegos dentro de 
 
 
 <img width="178" height="237" alt="yo" src="https://github.com/user-attachments/assets/7fbd2a9e-ba90-4135-a4bb-54a550062a47" />
+
+### Carol Robayo
+
+### Juliana Aguirre
+
+### Richard Navas
