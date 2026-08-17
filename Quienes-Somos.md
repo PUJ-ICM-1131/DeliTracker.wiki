@@ -21,5 +21,9 @@ Nací en diciembre de 2007 y actualmente soy estudiante de Ingeniería de Sistem
 <img width="178" height="237" alt="Carol" src="carol.jpg" />
 
 ### Juliana Aguirre
+Nací en el 2007 y actualmente soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Me interesa especialmente la tecnología, la inteligencia artificial y el desarrollo de soluciones innovadoras. Dentro de mis hobbies se encuentran explorar nuevas tecnologías, programar y trabajar en proyectos que me permitan poner en práctica mis conocimientos. He participado en diferentes proyectos académicos relacionados con el desarrollo de software donde he podido fortalecer mis habilidades de programación y trabajo en equipo. También me interesa la gestión de empresas y proyectos, ya que me gusta combinar los conocimientos tecnológicos con la organización, planificación y liderazgo. En un futuro cercano quisiera seguir desarrollándome en el área de inteligencia artificial, tecnología y gestión de proyectos.
+
+<img width="896" height="1200" alt="WhatsApp Image 2026-08-15 at 3 43 36 PM" src="https://github.com/user-attachments/assets/82ea0459-494e-4486-b836-7227fcc1cf18" />
+ 
 
 ### Richard Navas
