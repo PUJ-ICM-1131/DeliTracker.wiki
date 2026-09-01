@@ -27,3 +27,4 @@ Nací en octubre del 2007 y actualmente soy estudiante de Ingeniería de Sistema
  
 
 ### Richard Navas
+Nací en febrero de 2007, estudio ingenieria de sistemas en la universidad javeriana, me gusta el patinaje, las manualidades, los juegos de mesa, los videojuegos y la moda, me gusta mucho aprender cosas nuevas, en un futuro me gustaria enfocarme en la computación gráfica
