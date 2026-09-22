@@ -4,7 +4,7 @@
 Juliana Aguirre Ballesteros
 Carol Alexa Robayo Fuentes
 Brandon García Rodriguez
-Richard Arley Navas
+
 ### Quienes somos
 ## Biografías:
 
@@ -25,6 +25,3 @@ Nací en octubre del 2007 y actualmente soy estudiante de Ingeniería de Sistema
 
 <img width="178" height="237" alt="Juliana Aguirre" src="https://github.com/user-attachments/assets/82ea0459-494e-4486-b836-7227fcc1cf18" />
  
-
-### Richard Navas
-Nací en febrero de 2007, estudio ingenieria de sistemas en la universidad javeriana, me gusta el patinaje, las manualidades, los juegos de mesa, los videojuegos y la moda, me gusta mucho aprender cosas nuevas, en un futuro me gustaria enfocarme en la computación gráfica
